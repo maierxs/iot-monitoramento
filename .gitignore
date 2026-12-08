@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Banco de dados
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Front-end
+node_modules/
+dist/
+
+# Variáveis de ambiente
+.env
+.env.local
